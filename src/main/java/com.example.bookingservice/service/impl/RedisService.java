@@ -11,7 +11,7 @@ import java.time.Duration;
 @Service
 @RequiredArgsConstructor
 public class RedisService {
-    private final RedisTemplate<String,Object> redisTemplate;
+    private final RedisTemplate<String,String> redisTemplate;
 
 
 
